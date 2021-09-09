@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+This is the internal wiki for our project. Use this wiki to ensure internal quality :)
